@@ -5,7 +5,7 @@ Additionally, the stats of the given user can be queried.
 
 ### Single report [/report]
 
-[Arbitrary Link Text](Single-report)
+[/report calls page](Single-report)
 
 ### All reports [/reports]
 
