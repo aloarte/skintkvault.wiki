@@ -19,7 +19,6 @@ _Optionally_ it accepts the parameters **limit** and **offset**, which allows to
               
             "statusCode": 0,
             "content": {
-              "type": "com.skintker.domain.model.responses.LogListResponse",
               "logList": [
                 {
                   "date": "19-11-2023",
