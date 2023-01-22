@@ -1,4 +1,3 @@
-# Multiple reports 
 ### Get all reports from user [GET]
 Perform a **Get** against **/reports/{userId}** where **userId** is a valid-authenticated firebase ID to retrieve all the reports for the given user. 
 
