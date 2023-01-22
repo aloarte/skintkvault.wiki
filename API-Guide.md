@@ -19,4 +19,4 @@ Allows the query and deletion all the reports from a given user.
 
 Allows the query of statistics of the registered reports from a given user.
 
-[User stats calls page](Multiple-reports)
+[User stats calls page](User-stats)
