@@ -1,4 +1,4 @@
-### Add a new report [PUT]
+### [PUT] Add a new report 
 Perform a **Put** against **/report/{userId}** where **userId** is a valid-authenticated firebase ID to save a new report.
 
 + Url
@@ -49,7 +49,7 @@ Perform a **Put** against **/report/{userId}** where **userId** is a valid-authe
               "statusMessage": "Report stored correctly"
           }
 
-### Edit a report [PUT]
+###  [PUT] Edit a report
 Perform a **Put** against **/report/{userId}** where **userId** is a valid-authenticated firebase ID, having the same date as a previous saved log to edit its value.
 
 + Url
@@ -100,7 +100,7 @@ Perform a **Put** against **/report/{userId}** where **userId** is a valid-authe
               "statusMessage": "Report edited correctly"
           }
 
-### Delete a new report [DELETE]
+### [DELETE] Delete a new report 
 Perform a **Delete** against **/report/{userId}** where **userId** is a valid-authenticated firebase ID, passing the **logDate** to remove in a query parameter.
 
 + Url
