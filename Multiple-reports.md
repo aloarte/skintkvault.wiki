@@ -1,4 +1,4 @@
-### Get all reports from user [GET]
+### [GET] Get all reports from user 
 Perform a **Get** against **/reports/{userId}** where **userId** is a valid-authenticated firebase ID to retrieve all the reports for the given user. 
 
 _Optionally_ it accepts the parameters **limit** and **offset**, which allows to perform paginated calls.
@@ -57,7 +57,7 @@ _Optionally_ it accepts the parameters **limit** and **offset**, which allows to
             }
           }
 
-### Delete all report from user [DELETE]
+### [DELETE] Delete all report from user 
 Perform a **Delete** against **/reports/{userId}** where **userId** is a valid-authenticated firebase ID to delete all the reports from that user.
 
 + Url
