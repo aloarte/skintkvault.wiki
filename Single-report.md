@@ -1,5 +1,3 @@
-# Single report
-
 ### Add a new report [PUT]
 Perform a **Put** against **/report/{userId}** where **userId** is a valid-authenticated firebase ID to save a new report.
 
